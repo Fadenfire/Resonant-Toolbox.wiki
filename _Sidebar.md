@@ -1,6 +1,7 @@
 ##### Overpowered Stuff
 * <a href="https://github.com/Silly511/Resonant-Toolbox/wiki/Material-Relocation-Enforcer">Material Relocation Enforcer</a>
 * <a href="https://github.com/Silly511/Resonant-Toolbox/wiki/Immortality-Engine">Immortality Engine</a>
+* <a href="https://github.com/Silly511/Resonant-Toolbox/wiki/Infinity-Sword">Infinity Sword</a>
 
 ##### Items
 * <a href="https://github.com/Silly511/Resonant-Toolbox/wiki/Resonating-Engine">Resonating Engine</a>
