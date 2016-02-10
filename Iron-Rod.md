@@ -1,4 +1,4 @@
-Iron Rods are used in the creation of the MRE.
+Iron Rods are used in the creation of the MRE and Infinity Sword.
 
 ### Recipe
 
