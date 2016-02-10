@@ -1,4 +1,4 @@
-The Resonating Engine is a crafting ingredient, used in the creation of the MRE, and Immortality Engine.
+The Resonating Engine is a crafting ingredient, used in the creation of the MRE, Infinity Sword, and Immortality Engine.
 
 ### Recipe
 
