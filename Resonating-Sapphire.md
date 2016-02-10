@@ -1,4 +1,4 @@
-A Resonating Sapphire is a crafting ingredient, used in the creation of the MRE, Immortality Engine, and Resonating Engine.
+A Resonating Sapphire is a crafting ingredient, used in the creation of the MRE, Immortality Engine, Infinity Sword, and Resonating Engine.
 
 ### Recipe
 
