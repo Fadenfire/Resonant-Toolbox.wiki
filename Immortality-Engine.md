@@ -1,4 +1,4 @@
-The Immortality Engine does basically what its called: it grants the user immortality. You take no damage, except void damage, and your hunger never runs down. But it does not make you immortal for free(obviously), it uses 50K RF **per tick**. You can shift-rightclick with it in your hand to activate or deactivate it. Can store 600M RF.
+The Immortality Engine does basically what its called: it grants the user immortality. You take no damage, except void damage, and your hunger never runs down. But it does not make you immortal for free(obviously), it uses 3K RF per tick. You can shift-rightclick with it in your hand to activate or deactivate it. Can store 600M RF.
 
 ### Recipe
 
