@@ -2,7 +2,7 @@ A Resonating Sapphire is a crafting ingredient, used in the creation of the MRE,
 
 ### Recipe
 
-<img src="http://i.imgur.com/suBEZH0.png" height=200>
+<img src="http://i.imgur.com/kNfc9oU.png" height=200>
 
-* 1 <a href="https://github.com/Silly511/Resonant-Toolbox/wiki/Sapphire">Sapphire</a>
-* 32000mB of <a href="http://teamcofh.com/docs/thermal-foundation/fluids/resonant-ender/">Resonant Ender</a>
+* 4 <a href="https://github.com/Silly511/Resonant-Toolbox/wiki/Sapphire">Sapphires</a>
+* 32 <a href="http://minecraft.gamepedia.com/Nether_Star">Nether Stars</a>
