@@ -1,4 +1,4 @@
-The Material Relocation Enforcer, also know as a MRE, is an incredibly powerful tool that can break any block, even bedrock, instantly. It will use by default 200K RF per block broken, however this can be changed in the config file. Can store 60M RF.
+The Material Relocation Enforcer, also know as a MRE, is an incredibly powerful tool that can break any block, even bedrock, instantly. Right-Clicking will break a block, however shift-rightclicking will silk touch the block using twice as much power. It will use by default 200K RF per block broken, however this can be changed in the config file. Can store 60M RF.
 
 ### Recipe
 
