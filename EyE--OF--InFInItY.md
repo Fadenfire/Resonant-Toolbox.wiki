@@ -1,4 +1,4 @@
-The EyE OF InFInItY look very similar to the Eye Of Infinity, the only difference is the fact that the EyE OF InFInItY is glowing where the Eye Of Infinity is not. Used in the creation of the Immortality Engine.
+The EyE OF InFInItY looks very similar to the Eye Of Infinity, the only difference is the fact that the EyE OF InFInItY is glowing where the Eye Of Infinity is not. Used in the creation of the Immortality Engine.
 
 ### Recipe
 
