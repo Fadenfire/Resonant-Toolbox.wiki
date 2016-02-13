@@ -1,4 +1,4 @@
-The Infinity Sword is an extremely powerful weapon that can kill any mob instantly, at the price of 500K RF per mob. Hitting a mob with the sword kills it, while right-clicking with it shoots out a arrow which also kills anything instantly.
+The Infinity Sword is an extremely powerful weapon that can kill any mob instantly, at the price of 500K RF per mob. Hitting a mob with the sword kills it, while right-clicking with it shoots out a arrow made of pure energy which also kills anything instantly.
 
 ### Recipe
 
